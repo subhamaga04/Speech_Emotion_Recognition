@@ -217,8 +217,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Local reports, drafts, and demo video
-Demo.mp4
-SER_Project_Report*.docx
-SER_Project_Report*.pdf
-test_*.docx
+# Local media and document exports
+*.mp4
+*.docx
+*.pdf
